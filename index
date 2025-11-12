@@ -1,0 +1,105 @@
+<!DOCTYPE HTML>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+</head>
+<body>
+    <h1> Nitzan Myers</h1>
+    <img src="images/NitzanProfile.jpg" alt = "תמונת פרופיל של ניצן"
+    Width = "150" />
+
+    <h2> Summary</h2>
+    <p> Third-year Information Systems Management student at
+    Ben-Gurion University. Strong teamwork and adaptability,
+    with creative thinking and ability to perform under pressure. </p>
+    <hr>
+    <h2> Education</h2>
+    <ul>
+        <li>
+           High School | Yitzhak Rabin High School, Tel Mond | 2010-2016 
+        </li>
+        <li>
+           B.SC. In information system managment| Ben-Gurion University | 2023-present 
+        </li>
+    </ul>
+    <hr>
+    <h2> Work Experience</h2>
+    <ul>
+        <li>
+            <h3> Israel Defense Forces – Air Defense Division, Iron Dome
+                Battalion 947, Deputy Battery Commander </h3>
+             <p> 2017-2022</p>  
+             <ul>
+                <li>
+                    Led and managed soldiers during daily routine, training, and
+                    combat.
+                </li>
+               <li>
+                Experienced in working under pressure in challenging and
+                changing environments.
+               </li>
+               <li>
+                Took part in making and carrying out operational decisions
+                with military and civilian teams
+               </li> 
+               <li>
+                Recognized as ‘Outstanding Officer’ by the Air Defense
+                Commander (2021).
+               </li>
+             </ul> 
+        </li>
+        <li>
+            <h3> 
+              Gap Year Service, Scouts Youth Movement –
+                “Gilaam” A secure residential facility for high-risk youth  
+            </h3>
+            <p> 2016-2017</p>
+            <ul>
+                <li>
+                    Designed and delivered workshops and training programs for
+                    at-risk youth
+                </li>
+                <li>
+                   Managed budgets, trips, projects, and events. 
+                </li>
+                <li>
+                    Collaborated with supervisors and teams, developed people,
+                    and worked with diverse populations.
+                </li>
+            </ul>
+        </li>
+    </ul>
+    <hr>
+    <h2> Skills</h2>
+    <ul>
+        <li>  JAVA </li>
+        <li> SQL </li>
+        <li> C# </li>
+        <li> UML </li>
+        <li> EXCEL </li>
+    </ul>
+    <hr>
+    <h2> Awards and Certifications</h2>
+    <ul>
+        <li>
+          First-Year Outstanding Student, B.Sc. in Information Systems Management  
+        </li>
+    </ul>
+    <hr>
+    <h2> Other</h2>
+    <p>
+        <a href="hobbies"> My Hobbies</a> <br>
+        <a href="contact"> Contact me</a>
+    </p>
+    <hr>
+    <footer>
+        <p>&copy; 2025 Nitzan Myers</p>
+    </footer>
+
+</body>
+</html>
+</body>
+</html>

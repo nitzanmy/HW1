@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Hobbies</title>
+</head>
+<body>
+    <h1>My Hobbies</h1>
+    <ul>
+        <li>Reading books</li>
+        <li>Playing the guitar</li>
+        <li>Hiking</li>
+        <li> play volleyball </li>
+    </ul>
+    
+    <a href="index">Back to Resume</a>
+    <hr>
+    <footer>
+        <p>&copy; 2025 Nitzan Myers</p>
+    </footer>
+</body>
+</html>
